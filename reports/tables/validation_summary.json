@@ -1,0 +1,18 @@
+{
+  "holdout_clean_labels": {
+    "MAE": 49.709,
+    "MedAE": 25.143,
+    "RMSE": 252.302,
+    "MAPE_%": 2.158,
+    "Bias": -33.807
+  },
+  "holdout_rows": 9523,
+  "holdout_rows_implausible_labels": 103,
+  "cleaning_report_train": {
+    "rows_in": 38477,
+    "rpm_too_low": 196,
+    "rpm_too_high": 214,
+    "off_lane_median": 67,
+    "rows_out": 38000
+  }
+}

@@ -1,0 +1,7 @@
+model,MAE,MedAE,RMSE,MAPE_%,Bias
+"Baseline (equip x distance median, x market)",468.52,344.536,836.605,19.706,-449.937
+"LightGBM, all raw features (incl. market_index, city IDs)",133.638,60.724,640.772,5.539,-110.06
+"LightGBM, no market features, no level model",85.143,17.367,628.071,3.696,-36.064
+"Two-stage, stage 2 without quote_signal",103.36,31.138,632.605,4.527,-67.522
+"Two-stage, stage 2 with city IDs",94.863,26.062,631.069,4.128,-61.437
+Two-stage: market level + LightGBM (chosen),94.563,25.569,630.893,4.124,-60.977

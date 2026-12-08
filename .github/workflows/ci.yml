@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check src scripts tests
+      - name: Unit tests and deliverable checks
+        run: pytest -q
+      - name: Scorer validates committed deliverables
+        run: python scripts/score.py --predictions submission/validation_predictions.csv --december-predictions submission/december_chart_inputs.csv --output-dir /tmp/scorer

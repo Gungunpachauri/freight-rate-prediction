@@ -1,0 +1,16 @@
+test_month,train_months,model,n_test,MAE,MedAE,RMSE,MAPE_%,Bias
+2025-06,Jan-May,"Baseline (equip x distance median, x market)",4783,321.151,195.48,761.597,12.881,206.948
+2025-06,Jan-May,"LightGBM, no market features, no level model",4783,127.846,37.646,706.32,4.399,-105.905
+2025-06,Jan-May,Two-stage: market level + LightGBM (chosen),4783,114.827,34.403,696.229,4.149,-33.541
+2025-07,Jan-Jun,"Baseline (equip x distance median, x market)",4912,245.875,138.748,679.09,10.423,57.721
+2025-07,Jan-Jun,"LightGBM, no market features, no level model",4912,101.036,25.015,630.075,3.938,-52.697
+2025-07,Jan-Jun,Two-stage: market level + LightGBM (chosen),4912,100.546,30.918,624.441,4.082,5.088
+2025-08,Jan-Jul,"Baseline (equip x distance median, x market)",4759,351.89,245.868,739.248,15.282,-329.933
+2025-08,Jan-Jul,"LightGBM, no market features, no level model",4759,164.576,84.914,627.175,8.067,1.379
+2025-08,Jan-Jul,Two-stage: market level + LightGBM (chosen),4759,115.528,46.168,616.29,5.584,0.165
+2025-09,Jan-Aug,"Baseline (equip x distance median, x market)",4670,533.429,404.654,876.841,21.965,-519.319
+2025-09,Jan-Aug,"LightGBM, no market features, no level model",4670,77.992,15.811,610.083,3.114,-39.813
+2025-09,Jan-Aug,Two-stage: market level + LightGBM (chosen),4670,92.249,24.657,613.8,3.681,-62.878
+2025-10,Jan-Sep,"Baseline (equip x distance median, x market)",4853,360.623,248.603,766.715,15.722,-335.929
+2025-10,Jan-Sep,"LightGBM, no market features, no level model",4853,93.015,19.17,645.285,4.296,-31.949
+2025-10,Jan-Sep,Two-stage: market level + LightGBM (chosen),4853,90.033,18.923,644.766,4.229,-35.806
