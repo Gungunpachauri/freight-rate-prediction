@@ -11,3 +11,6 @@ models/
 
 # original assessment brief: not ours to republish
 docs/assessment/
+
+# personal prep notes (kept locally only)
+docs/LOOM_SCRIPT.md

@@ -71,7 +71,7 @@ The scoring months come strictly **after** the labelled data, so every split is 
 │   └── december_chart_inputs.csv      # December inputs with predicted_rate filled
 ├── reports/                     # Freight_Rate_Report.pdf, figures/, tables/
 ├── tests/                       # unit tests + checks on the deliverables
-├── docs/                        # EXPERIMENTS.md, LOOM_SCRIPT.md
+├── docs/                        # EXPERIMENTS.md: every experiment, incl. rejected ones
 └── .github/workflows/ci.yml     # lint, tests and scorer run on every push
 ```
 
